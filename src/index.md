@@ -25,7 +25,9 @@ Aktuelle di.day-Termine findest du unter <a href="https://events.diday.org">even
 </noscript>
 
 
+<noscript>
 ### Jung-Hacker*innen-Tag – Jugendveranstaltungen
+</noscript>
 
 Mehr zu unserem Jugendangebot: [Jung-Hacker*innen-Tag findest du hier](/jugendtreff/jung-hackerinnen-tag/).
 
@@ -183,3 +185,11 @@ Aktuelle Jugendtreff-Termine findest du unter <a href="https://termine.meinflens
 })();
 </script>
 
+
+<noscript>
+### Hacks on the Beach 2027 #hotb27
+
+***SAVE THE DATE: 08.10. - 10.10.2027***
+
+Wir sind fleißig am planen! Weitere Details folgen... =]
+</noscript>
