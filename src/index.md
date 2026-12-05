@@ -183,3 +183,8 @@ Aktuelle Jugendtreff-Termine findest du unter <a href="https://termine.meinflens
 })();
 </script>
 
+### Hacks on the Beach 2027 #hotb27
+
+***SAVE THE DATE: 08.10. - 10.10.2027***
+
+Wir sind fleißig am planen! Weitere Details folgen... =]
