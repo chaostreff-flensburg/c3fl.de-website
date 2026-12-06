@@ -15,7 +15,7 @@ export default ({ search, ...props }) => (
 
       if(page.slug === "events"){
         subpages.push({
-          title: "Hacks on the Beach 2026",
+          title: "Hacks on the Beach 2027",
           url: "https://hotb.c3fl.de/de/",
         })
       }
